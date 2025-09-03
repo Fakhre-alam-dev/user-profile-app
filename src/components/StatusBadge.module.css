@@ -1,0 +1,16 @@
+.badge {
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+.active {
+  color: white;
+  background-color: green;
+}
+
+.inactive {
+  color: white;
+  background-color: gray;
+}
